@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nathaniel
 
-🎓 BSIT Student • 💻 Developer in Progress • 🎮 Game Dev Explorer  
+🎓 BSIT Student • 💻 Developer in Progress
 
 I build projects to understand how systems actually work — not just how to pass them.
 
@@ -55,7 +55,7 @@ I build projects to understand how systems actually work — not just how to pas
 
 ## 📊 GitHub Stats
 
-*(Currently in training arc. Progress will be visible over time.)**
+*(Currently in training arc. Progress will be visible over time.)*
 <!-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nathaniel-ramos&show_icons=true&hide_title=true) -->
 
 ---
