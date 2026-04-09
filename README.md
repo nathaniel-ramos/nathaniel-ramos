@@ -55,8 +55,8 @@ I build projects to understand how systems actually work — not just how to pas
 
 ## 📊 GitHub Stats
 
-<!-- Replace 'your-username' with your actual GitHub username -->
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nathaniel-ramos&show_icons=true&hide_title=true)
+*(Currently in training arc. Progress will be visible over time.)**
+<!-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nathaniel-ramos&show_icons=true&hide_title=true) -->
 
 ---
 
