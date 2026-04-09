@@ -65,6 +65,6 @@ I build projects to understand how systems actually work — not just how to pas
 Open to collaborating on:
 - Small systems
 - Learning projects
-- Game prototypes
+- Open-Source Projects
 
 ---
